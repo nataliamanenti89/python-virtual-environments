@@ -14,10 +14,10 @@ This repository includes a simple Python example using Colorama, an external lib
 
 The library was installed inside the project's virtual environment.
 
-# To install the dependencies, run:
+### To install the dependencies, run:
 
 python -m pip install -r requirements.txt
 
-# To execute the example, run:
+#### To execute the example, run:
 
 python examples/colorama_demo.py
